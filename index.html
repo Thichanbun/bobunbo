@@ -1,51 +1,90 @@
 <!DOCTYPE html>
 <html lang="vi">
 <head>
-<meta charset="UTF-8">
-<title>Trang 1</title>
-<style>
-    body {
-        margin: 0; padding: 0;
-        background: #000;
-        color: #fff;
-        font-family: Arial;
-        text-align: center;
-        padding: 20px;
-    }
-    img {
-        max-width: 70%;
-        border-radius: 20px;
-        margin-top: 20px;
-    }
-    button {
-        margin-top: 25px;
-        padding: 12px 22px;
-        font-size: 18px;
-        border: none;
-        border-radius: 8px;
-        background: white;
-        color: black;
-        cursor: pointer;
-    }
-</style>
+    <meta charset="UTF-8">
+    <title>Kỷ niệm của tụi mình - Màn 1</title>
+
+    <style>
+        /* CSS ĐÃ SỬA LỖI */
+        body {
+            margin: 0; 
+            padding: 0;
+            background: #ffe6ea; /* Nền hồng nhạt */
+            color: #000; /* Màu chữ đen đậm để nổi bật trên nền hồng */
+            font-family: "Poppins", sans-serif;
+            text-align: center;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        img {
+            width: 260px;
+            border-radius: 20px;
+            box-shadow: 0 0 15px #ff9bb3;
+            margin-bottom: 15px;
+        }
+
+        .message-text {
+            max-width: 400px;
+            text-align: center;
+            font-size: 16px;
+            color: #444; /* Màu chữ tối cho đoạn văn */
+            margin: 15px 0 25px 0; 
+            padding: 10px;
+            border-radius: 8px;
+            background-color: #ffc9d2; 
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        
+        button {
+            padding: 12px 22px;
+            font-size: 18px;
+            border: none;
+            border-radius: 12px;
+            background: #ff5f8f; /* Nút màu hồng */
+            color: white; /* Chữ trên nút màu trắng */
+            cursor: pointer;
+            transition: 0.25s;
+            margin-top: 15px;
+        }
+
+        button:hover {
+            background: #ff3670;
+        }
+        
+        a {
+            text-decoration: none;
+        }
+    </style>
 </head>
+
 <body>
 
-<h2>Gửi đến người anh thương ❤️</h2>
+    <div>
+        <h2>Gửi đến người anh thương ❤️</h2>
+        <img src="your-image.jpg" alt="Ảnh Couple">
+        
+        <p class="message-text">Có những cuộc gặp không ngờ là khởi đầu cho cả một câu chuyện dài. Cảm ơn vì đã ở bên anh thời gian qua. Anh yêu vợ nhiều lắm 💖</p>
 
-<img src="your-image.jpg">
+        <audio id="music" src="your-music.mp3" autoplay loop></audio>
 
-<p style="margin-top:20px; line-height:1.5; font-size:20px;">
-    Có những cuộc gặp không ngờ là khởi đầu cho cả một câu chuyện dài.<br>
-    Cảm ơn vì đã ở bên anh thời gian qua.<br>
-    Anh yêu vợ nhiều lắm 💗
-</p>
+        <button onclick="playMusic()">💖 Bấm để nghe nhạc 💖</button>
+        
+        <a href="page.html">
+            <button>➡ NEXT</button>
+        </a>
+    </div>
 
-<audio autoplay loop>
-    <source src="your-music.mp3" type="audio/mp3">
-</audio>
-
-<button onclick="location.href='page2.html'">Next</button>
+<script>
+// Thêm lại hàm playMusic, dù audio có autoplay
+function playMusic() {
+    document.getElementById("music").play();
+}
+</script>
 
 </body>
 </html>
